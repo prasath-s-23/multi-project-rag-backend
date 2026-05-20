@@ -4,7 +4,6 @@ import json
 import threading
 import uuid
 from datetime import datetime, timezone, timedelta
-from pathlib import Path
 
 from config import settings
 from storage.paths import admin_lock_path
